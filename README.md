@@ -41,15 +41,18 @@ npm run preview
 
 ## Deploy (Netlify)
 
+**Live site:** https://fir-and-found-estate-sales.netlify.app/  
+**Dashboard:** https://app.netlify.com/projects/fir-and-found-estate-sales
+
 Repo includes `netlify.toml` (builds from `website/`, SPA redirects enabled).
 
 ```bash
 cd website
 npm run build
-npx netlify-cli deploy --prod --dir=dist --no-build
+npx netlify-cli deploy --prod --dir=dist --no-build --site fir-and-found-estate-sales
 ```
 
-For continuous deploys: claim the site in Netlify, connect this GitHub repo, and set the build base directory to `website`.
+For continuous deploys: in the Netlify dashboard, connect this GitHub repo to the existing `fir-and-found-estate-sales` project (base directory is already set via `netlify.toml`).
 
 ## Before you launch for real
 

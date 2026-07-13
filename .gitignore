@@ -4,3 +4,9 @@ dist/
 *.local
 .env
 .env.*
+
+# Local Netlify CLI cache (keep site link state)
+.netlify/*
+!.netlify/state.json
+website/.netlify/*
+!website/.netlify/state.json
