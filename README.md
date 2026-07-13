@@ -39,10 +39,22 @@ npm run preview
 - `/plan` — Business plan summary
 - `/contact` — Walkthrough request form
 
+## Deploy (Netlify)
+
+Repo includes `netlify.toml` (builds from `website/`, SPA redirects enabled).
+
+```bash
+cd website
+npm run build
+npx netlify-cli deploy --prod --dir=dist --no-build
+```
+
+For continuous deploys: claim the site in Netlify, connect this GitHub repo, and set the build base directory to `website`.
+
 ## Before you launch for real
 
 1. Replace `hello@firandfound.example` with your real email
 2. Connect the contact form to Formspree, Basin, Netlify Forms, or your backend
 3. Add your real photos
-4. File the Oregon LLC and claim Google Business / EstateSales profiles
+4. Claim Google Business / EstateSales profiles (LLC is registered)
 5. Have an Oregon attorney review your client contract
