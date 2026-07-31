@@ -4,9 +4,9 @@ Use with `docs/BUSINESS_PLAN.md`.
 
 ## Legal & money
 - [ ] Confirm final business name and ownership percentages
-- [ ] File Oregon LLC (Secretary of State)
-- [ ] Get EIN
-- [ ] Open business checking account
+- [x] File Oregon LLC (Secretary of State)
+- [x] Get EIN
+- [x] Open business checking account
 - [ ] Draft / review operating agreement
 - [ ] Get general liability insurance quote (+ care/custody if available)
 - [ ] Check city business license where you’ll be based
