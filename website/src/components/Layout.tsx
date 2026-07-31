@@ -73,7 +73,9 @@ export function Layout() {
               <h3>Get in touch</h3>
               <p><Link to="/contact">Request a walkthrough</Link></p>
               <p>Oregon · Portland metro &amp; beyond</p>
-              <p>hello@firandfound.example</p>
+              <p>
+                <a href="mailto:joeymcveigh150@gmail.com">joeymcveigh150@gmail.com</a>
+              </p>
             </div>
           </div>
           <div className="footer-meta">

@@ -54,10 +54,17 @@ npx netlify-cli deploy --prod --dir=dist --no-build --site fir-and-found-estate-
 
 For continuous deploys: in the Netlify dashboard, connect this GitHub repo to the existing `fir-and-found-estate-sales` project (base directory is already set via `netlify.toml`).
 
+## Contact form
+
+The walkthrough form uses **Netlify Forms** (`form-name: walkthrough`).
+
+- Submissions appear in Netlify → Project → Forms
+- Turn on email alerts under Forms → Form notifications
+- Contact email on the site: `joeymcveigh150@gmail.com`
+
 ## Before you launch for real
 
-1. Replace `hello@firandfound.example` with your real email
-2. Connect the contact form to Formspree, Basin, Netlify Forms, or your backend
-3. Add your real photos
-4. Claim Google Business / EstateSales profiles (LLC is registered)
-5. Have an Oregon attorney review your client contract
+1. Confirm form email notifications in the Netlify dashboard
+2. Add your real photos
+3. Claim Google Business / EstateSales profiles (LLC is registered)
+4. Have an Oregon attorney review your client contract
