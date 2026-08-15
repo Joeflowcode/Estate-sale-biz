@@ -26,7 +26,3 @@ export default async (request) => {
     label: match.matchedAddress,
   });
 };
-
-export const config = {
-  path: "/api/geocode",
-};
