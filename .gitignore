@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# Netlify
+.netlify/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea
+.vscode/
+*.swp
+*.swo
+
+# Python leftovers
+__pycache__/
+.venv/
+.mypy_cache/
+
+# Tests / coverage
+coverage/
