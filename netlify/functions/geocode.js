@@ -1,8 +1,7 @@
-export default async (request) => {
-  const url = new URL(request.url);
-  const q = url.searchParams.get("q") ?? "";
+export async function handler(event) {
+  const q = event.queryStringParameters?.q ?? "";
   if (!q.trim()) {
-    return Response.json({ error: "missing q" }, { status: 400 });
+    return json(400, { error: "missing q" });
   }
 
   const census = new URL("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress");
@@ -13,16 +12,24 @@ export default async (request) => {
 
   const res = await fetch(census);
   if (!res.ok) {
-    return Response.json({ error: "geocoder failed" }, { status: 502 });
+    return json(502, { error: "geocoder failed" });
   }
   const data = await res.json();
   const match = data?.result?.addressMatches?.[0];
   if (!match) {
-    return Response.json({ error: "no match" }, { status: 404 });
+    return json(404, { error: "no match" });
   }
-  return Response.json({
+  return json(200, {
     lat: match.coordinates.y,
     lng: match.coordinates.x,
     label: match.matchedAddress,
   });
-};
+}
+
+function json(statusCode, body) {
+  return {
+    statusCode,
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  };
+}
